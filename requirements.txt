@@ -1,0 +1,12 @@
+ultralytics
+albumentations
+clearml
+typer
+# for server
+fastapi
+uvicorn
+loguru
+
+matplotlib
+seaborn
+pandas

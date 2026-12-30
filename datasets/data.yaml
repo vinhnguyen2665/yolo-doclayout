@@ -1,0 +1,16 @@
+names:
+  '0': Caption
+  '1': Footnote
+  '10': Title
+  '2': Formula
+  '3': List-item
+  '4': Page-footer
+  '5': Page-header
+  '6': Picture
+  '7': Section-header
+  '8': Table
+  '9': Text
+path: ./datasets
+test: images/test
+train: images/train
+val: images/val
